@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Illustrated cover for Art Gallery Management System project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B0F2E"/>
+      <stop offset="100%" stop-color="#0F0819"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="46%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D0716" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="320" cy="200" r="220" fill="url(#glow)"/>
+  <path d="M542 74l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#E9D5FF" opacity="0.72"/>
+  <circle cx="88" cy="304" r="2" fill="#D8B4FE" opacity="0.6"/>
+
+  <!-- Left framed artwork -->
+  <g transform="translate(116 84)">
+    <rect width="176" height="226" rx="14" fill="#211332" stroke="#C084FC" stroke-opacity="0.5" stroke-width="2.5"/>
+    <rect x="18" y="18" width="140" height="148" rx="8" fill="#140A22"/>
+    <circle cx="118" cy="58" r="20" fill="#E9D5FF" opacity="0.88"/>
+    <path d="M18 142 L62 94 L98 130 L124 106 L158 142 V166 H18 Z" fill="#A855F7"/>
+    <path d="M18 152 L74 114 L112 146 L158 122 V166 H18 Z" fill="#5B21B6" opacity="0.85"/>
+    <rect x="28" y="185" width="76" height="7" rx="3.5" fill="#FAF5FF" opacity="0.82"/>
+    <rect x="28" y="199" width="46" height="5" rx="2.5" fill="#C4B5D4" opacity="0.5"/>
+  </g>
+
+  <!-- Right gallery card -->
+  <g transform="translate(324 84)">
+    <rect width="200" height="132" rx="14" fill="#211332" stroke="#C084FC" stroke-opacity="0.34" stroke-width="1.8"/>
+    <rect x="16" y="16" width="168" height="72" rx="8" fill="#0D0716"/>
+    <circle cx="56" cy="52" r="19" fill="#9333EA"/>
+    <rect x="86" y="34" width="38" height="36" rx="8" fill="#C084FC" opacity="0.85"/>
+    <polygon points="154,32 174,70 134,70" fill="#E9D5FF" opacity="0.85"/>
+    <rect x="18" y="102" width="90" height="6" rx="3" fill="#FAF5FF" opacity="0.78"/>
+    <rect x="18" y="114" width="52" height="5" rx="2.5" fill="#C084FC" opacity="0.55"/>
+  </g>
+
+  <g transform="translate(324 236)">
+    <rect width="200" height="74" rx="14" fill="#6D28D9" stroke="#D8B4FE" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="20" y="21" width="32" height="32" rx="8" fill="#FAF5FF" opacity="0.16"/>
+    <path d="M29 37 L36 30 L43 37 L36 44 Z" fill="#FAF5FF"/>
+    <rect x="66" y="26" width="96" height="7" rx="3.5" fill="#FAF5FF" opacity="0.9"/>
+    <rect x="66" y="41" width="68" height="6" rx="3" fill="#E9D5FF" opacity="0.7"/>
+  </g>
+</svg>
