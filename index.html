@@ -1,187 +1,40 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nishu Gurung — BSc (Hons) Computing student at Informatics College Pokhara, Aspiring Web Developer.">
-    <title>Nishu Gurung | Computing Student & Aspiring Web Developer</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/main.css">
-</head>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nishu Gurung | Frontend Development, QA &amp; UI/UX</title>
+<meta name="description" content="Explore Nishu Gurung’s frontend, design and testing projects from Pokhara, Nepal.">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
 <body>
-    <site-navbar></site-navbar>
-
-    <main>
-        <!-- ─── Hero ─────────────────────────────── -->
-        <section class="hero">
-            <div class="container">
-                <div class="hero-inner">
-                    <div class="hero-text">
-                        
-                        <h1>Nishu Gurung</h1>
-                        <p class="hero-subtitle">Computing Student&nbsp;|&nbsp;Aspiring Web Developer</p>
-                        <p class="hero-intro">
-                            I am a BSc&nbsp;(Hons) Computing student at Informatics College Pokhara
-                            with foundational knowledge of Python, Java, JavaScript, React, HTML and CSS.
-                            I enjoy building web interfaces and am seeking an internship where I can
-                            contribute, learn from experienced developers and improve through practical work.
-                        </p>
-                        <div class="hero-buttons">
-                            <a href="projects.html" class="btn btn-primary">&#128193;&nbsp; View Projects</a>
-                            <a href="resume.html"   class="btn btn-outline">&#128196;&nbsp; Download Resume</a>
-                            <a href="contact.html"  class="btn btn-ghost">&#9993;&nbsp; Contact Me</a>
-                        </div>
-                    </div>
-
-                    <div class="profile-photo-wrap">
-                        <!--
-                            PHOTO: To display your real photo here:
-                            1. Save your photo as:  assets/profile.jpg
-                            2. Remove the .avatar-initials div below
-                            3. Uncomment the <img> tag below
-
-                            <img
-                                src="assets/profile.jpg"
-                                alt="Nishu Gurung — portrait"
-                                class="profile-img-container"
-                                style="display:block; width:165px; height:165px; object-fit:cover; border-radius:16px; border:3px solid var(--primary-light); box-shadow: var(--shadow-md);"
-                            >
-                        -->
-                        <div class="profile-img-container">
-                            <div class="avatar-initials" role="img" aria-label="Nishu Gurung — initials avatar"></div>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ─── Skills Strip ─────────────────────── -->
-        <div class="skills-strip">
-            <div class="container">
-                <div class="skills-strip-inner">
-                    <span class="strip-label">Technologies I work with:</span>
-                    <div class="strip-chips">
-                        <span class="strip-chip">HTML</span>
-                        <span class="strip-chip">CSS</span>
-                        <span class="strip-chip">JavaScript</span>
-                        <span class="strip-chip">React</span>
-                        <span class="strip-chip">Python</span>
-                        <span class="strip-chip">Java</span>
-                        <span class="strip-chip">Figma</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- ─── Featured Projects ─────────────────── -->
-        <section class="section-padding" style="background: var(--surface-alt);">
-            <div class="container">
-                <p class="section-label">My Work</p>
-                <h2 class="section-heading">Featured Projects</h2>
-
-                <div class="projects-preview-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card project-featured">
-                        <p class="project-type">Frontend — Academic Project <span class="featured-badge">Most Relevant</span></p>
-                        <h3>Shoe E-Commerce Website</h3>
-                        <p class="project-desc">
-                            A static frontend e-commerce website for a shoe store, built as part of my academic coursework.
-                            Focuses on responsive layout, product listing UI and basic interactivity.
-                            No backend, payment system or database was implemented.
-                        </p>
-                        <div class="tech-row">
-                            <span class="tech-badge">HTML</span>
-                            <span class="tech-badge">CSS</span>
-                            <span class="tech-badge">JavaScript</span>
-                        </div>
-                        <!-- Add repo/demo links here when available -->
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <p class="project-type">Frontend — Academic Project</p>
-                        <h3>Bookstore Website</h3>
-                        <p class="project-desc">
-                            A bookstore web application built using React as an academic project.
-                            Demonstrates component-based architecture, JSX and basic state management.
-                        </p>
-                        <div class="tech-row">
-                            <span class="tech-badge">React</span>
-                            <span class="tech-badge">JavaScript</span>
-                            <span class="tech-badge">HTML</span>
-                            <span class="tech-badge">CSS</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 3: this portfolio -->
-                    <div class="project-card">
-                        <p class="project-type">Personal Project</p>
-                        <h3>This Portfolio Website</h3>
-                        <p class="project-desc">
-                            A multi-page personal portfolio built with plain HTML, CSS and JavaScript using Web Components.
-                            Developed with AI assistance (Antigravity by Google DeepMind). No frameworks or build tools.
-                        </p>
-                        <div class="tech-row">
-                            <span class="tech-badge">HTML5</span>
-                            <span class="tech-badge">CSS3</span>
-                            <span class="tech-badge">JavaScript</span>
-                            <span class="tech-badge">Web Components</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://nishugurung.com.np/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
-                                &#127760; Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="text-center mt-4">
-                    <a href="projects.html" class="btn btn-outline">View All Projects</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- ─── About Teaser ──────────────────────── -->
-        <section class="section-padding-sm">
-            <div class="container">
-                <div style="max-width:680px; margin:0 auto; text-align:center;">
-                    <p class="section-label">About Me</p>
-                    <h2 class="section-heading centered">A Student Who Loves Building for the Web</h2>
-                    <p style="color:var(--text-muted); font-size:1.02rem; line-height:1.85;">
-                        I am studying BSc&nbsp;(Hons) Computing at Informatics College Pokhara, affiliated with
-                        London Metropolitan University, UK. I enjoy learning how interfaces come together — from
-                        writing semantic HTML to styling with CSS to adding interactivity with JavaScript and React.
-                        I am looking for an internship that gives me the opportunity to work alongside experienced
-                        developers and grow through real projects.
-                    </p>
-                    <div class="mt-3">
-                        <a href="about.html" class="btn btn-primary">More About Me</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ─── CTA Banner ────────────────────────── -->
-        <section style="background:var(--primary-light); border-top:1px solid var(--primary-border); border-bottom:1px solid var(--primary-border); padding:3rem 0;">
-            <div class="container text-center">
-                <h2 style="color:var(--primary); margin-bottom:.5rem;">Open to Internship Opportunities</h2>
-                <p style="color:#1E40AF; max-width:520px; margin:0 auto 1.5rem;">
-                    I am actively seeking an internship in the field of IT where I can learn, contribute
-                    and grow alongside a team. Feel free to get in touch.
-                </p>
-                <div style="display:flex; gap:.75rem; justify-content:center; flex-wrap:wrap;">
-                    <a href="contact.html"  class="btn btn-primary">Get in Touch</a>
-                    <a href="resume.html"   class="btn btn-outline" style="border-color:#1D4ED8; color:#1D4ED8;">View Resume</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <site-footer></site-footer>
-    <script src="js/components.js"></script>
-</body>
-</html>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header><div class="wrap bar"><a class="brand" href="#about"><span>✦</span> Nishu Gurung</a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#portfolio">Portfolio</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section id="about" class="wrap">
+<div class="intro">
+<small class="status">Available for an internship</small>
+<h1>Hi, I’m <em>Nishu.</em></h1>
+<strong>Frontend Development <i>✦</i> QA &amp; Testing <i>✦</i> UI/UX</strong>
+<p>I’m a third-year Computing student at Informatics College Pokhara. I build websites with React and JavaScript and design interfaces in Figma. I’m especially interested in quality assurance (QA). I enjoy testing features, finding bugs and making websites easier to use.</p>
+<div class="actions"><a class="btn" href="#portfolio">View projects　<svg aria-hidden="true" style="transform:rotate(90deg);vertical-align:middle" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13L13 3M3 3H13V13"/></svg></a><a class="btn ghost" href="#contact">Let’s talk　<svg aria-hidden="true" style="transform:rotate(0deg);vertical-align:middle" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+</div>
+<div class="art" aria-hidden="true"><canvas id="dust" width="1150" height="1150"></canvas><div class="orb">NG</div><b>✦</b><b>✦</b><b>✦</b></div>
+</section>
+<section class="wrap" id="skills"><small>01　 /　 What I do</small><h2>My skills</h2>
+<div class="grid">
+<article><i>&lt;/&gt;</i><h3>Frontend development</h3><p>I build responsive layouts and reusable React components, and use Redux to manage application state.</p></article>
+<article><i>◇</i><h3>UI/UX design</h3><p>I use Figma and Balsamiq to plan page layouts, explore navigation and turn ideas into wireframes.</p></article>
+<article><i>✓</i><h3>Quality assurance</h3><p>I test user flows manually, from signing in to adding products to a cart, and check how the interface works with stored data.</p></article>
+</div></section>
+<section class="wrap" id="tools"><small>02　 /　 Tools & technologies</small><h2>My tech stack</h2><div class="filters"></div><div class="grid stack"></div></section>
+<section class="wrap" id="portfolio"><small>03　 /　 Portfolio</small><h2>Selected projects</h2><div class="filters"></div><div class="grid"></div></section>
+<section class="wrap" id="resume"><small>04　 /　 Background</small><h2>Resume</h2>
+<div class="timeline"><h3>BSc (Hons) Computing</h3><p>Third year · Informatics College Pokhara<br>Affiliated with London Metropolitan University, UK</p>
+<h3>Academic projects</h3><p>Built a React bookstore and a responsive shoe store. On the Handiverse team, I connected the database and tested the customer and admin features.</p></div>
+<a class="btn" href="Nishu_Gurung_CV.pdf" download>Download CV　<svg aria-hidden="true" style="transform:rotate(135deg);vertical-align:middle" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13L13 3M3 3H13V13"/></svg></a></section>
+<section class="wrap" id="contact"><small>05　 /　 Contact</small><h2>Let’s get in touch</h2><p>I’m based in Pokhara, Nepal and available for an internship in quality assurance, frontend development or UI/UX design.</p>
+<div class="actions"><a class="btn" href="mailto:grgnishu11@gmail.com">grgnishu11@gmail.com　<svg aria-hidden="true" style="transform:rotate(0deg);vertical-align:middle" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13L13 3M3 3H13V13"/></svg></a><a href="tel:+9779703605057">+977 9703605057</a></div></section>
+</main><footer class="wrap bar"><span>© <span id="year"></span> Nishu Gurung</span><button id="motion">Pause sparkle</button><a href="#about">Back to top <svg aria-hidden="true" style="transform:rotate(-45deg);vertical-align:middle" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13L13 3M3 3H13V13"/></svg></a></footer>
+<dialog aria-labelledby="title"><button aria-label="Close" id="close">×</button><div></div></dialog>
+</body></html>
